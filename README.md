@@ -1,8 +1,8 @@
 # Samantha Scarlette Ibañez | Data Analytics Portfolio
 
-Welcome to my professional data analytics portfolio.
+Welcome to my data analytics portfolio.
 
-I am building a portfolio focused on financial, business, macroeconomic and operations analytics using SQL, Python, R, Excel, Power BI and Tableau.
+This portfolio focuses on financial, business, macroeconomic and operations analytics using SQL, Python, R, Excel, Power BI and Tableau.
 
 My goal is to develop end-to-end analytics projects that transform raw data into clear business insights, executive dashboards and actionable recommendations.
 
