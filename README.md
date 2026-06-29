@@ -76,6 +76,7 @@ data-analytics-portfolio/
 └── docs/
     ├── portfolio-roadmap.md
     └── project-template.md
+```
 
 ---
 ## Note
